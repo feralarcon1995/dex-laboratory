@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "ESNext",
+    "jsx": "react-jsx",
+    "moduleResolution": "Bundler",
+    "allowJs": true,
+    "checkJs": false,
+    "noEmit": true,
+    "strict": false,
+    "skipLibCheck": true,
+    "types": ["vitest/globals", "vite/client"],
+    "ignoreDeprecations": "6.0"
+  },
+  "include": ["src", "tests", "vite.config.js", "eslint.config.js"],
+  "exclude": ["node_modules", "dist", "build"]
+}
